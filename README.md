@@ -39,10 +39,10 @@ Effects below come from the interpretable Ridge model and hold all other feature
 
 ## Recommendations for the Dealership
 
-1. **Prioritize** late-model trucks, 4WD vehicles and diesels with clean titles and moderate mileage.
-2. **Avoid or buy deeply discounted** salvage, rebuilt and missing-title cars.
-3. **Recondition** cars when it can move them from fair to good or excellent condition.
-4. **Price off age and mileage first**, then adjust for drivetrain, fuel type, body type and condition.
+1. **Prioritize late-model trucks, 4WD vehicles and diesels with clean titles.** Diesels list about 82% above the average car and 4WD about 15% above (front-wheel drive is 13% below). Pickups (+15%) and trucks (+13%) beat sedans (-18%) even after accounting for age and mileage.
+2. **Avoid salvage, rebuilt and missing-title cars, or buy them at a deep discount.** Clean titles carry about a 19% premium; missing titles sell about 32% below average and salvage 12% below.
+3. **Invest in reconditioning when it can lift a car's condition grade.** Going from fair (-35%) to excellent (+22%) is a swing of roughly 57 points, the largest effect a dealer can directly change.
+4. **Price off age and mileage first.** Each extra year cuts price by about 6.6% and each extra 10,000 miles by about 3.8%. Set the base price from these, then adjust for drivetrain, fuel, body type and condition.
 
 ## Next Steps
 
